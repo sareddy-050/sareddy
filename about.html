@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MySite — About / Services</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body { background: #fbfcff; color: #111827; }
+    .hero-small { padding: 4.5rem 1rem; background: linear-gradient(90deg,#eef2ff, #f8fafc); border-bottom: 1px solid rgba(15,23,42,0.04); }
+    .service-card { border-radius: 12px; box-shadow: 0 6px 18px rgba(12,14,29,0.06); }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">MySite</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav2"
+              aria-controls="nav2" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav2">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero-small text-center">
+    <div class="container">
+      <h1 class="fw-bold">About Our Work</h1>
+      <p class="text-muted">We craft modern UI patterns by remixing Bootstrap components responsibly.</p>
+    </div>
+  </section>
+
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-8">
+          <h3 class="mb-4">Services & Solutions</h3>
+
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="card service-card p-3 h-100">
+                <h5>Landing Pages</h5>
+                <p class="small text-muted mb-0">Polished marketing pages optimized for conversions and clarity.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="card service-card p-3 h-100">
+                <h5>UI Component Remix</h5>
+                <p class="small text-muted mb-0">Take Bootstrap components and fashion original layouts and interactions.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="card service-card p-3 h-100">
+                <h5>Responsive Design</h5>
+                <p class="small text-muted mb-0">Mobile-first approach with consistent spacing, rhythm and typography.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="card service-card p-3 h-100">
+                <h5>Form & Contact Integration</h5>
+                <p class="small text-muted mb-0">Accessible forms that work well with static hosting (Netlify) or APIs.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="col-lg-4">
+          <div class="card p-3">
+            <h6 class="mb-3">Why choose this approach?</h6>
+            <p class="small text-muted mb-0">It teaches you how to compose patterns and keep code maintainable — not just copy/paste.</p>
+            <a class="btn btn-outline-primary btn-sm mt-3" href="contact.html">Start a Project</a>
+          </div>
+        </aside>
+      </div>
+
+      <!-- team -->
+      <hr class="my-5">
+      <h4 class="mb-3">Team & Mentors</h4>
+      <div class="row g-3">
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card p-3 text-center">
+            <img src="amar.jpg" class="rounded-circle mx-auto d-block mb-3" alt="avatar" width="96" height="96">
+            <h6 class="mb-0">AMAR</h6>
+            <small class="text-muted">Design Lead</small>
+          </div>
+        </div>
+        </div>
+        <!-- add more members if needed -->
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-4 text-center small">
+    <div class="container">
+      <div>© <span id="yr2"></span>Designed with Bootstrap 5</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>document.getElementById('yr2').textContent = new Date().getFullYear();</script>
+</body>
+</html>
